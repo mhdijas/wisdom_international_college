@@ -1,0 +1,35 @@
+.menu-3{
+  display: flex;
+  justify-content: center;
+  /*align-items: left;*/
+ margin: 0 auto;
+  list-style: none;
+  
+ 
+}
+
+.menu-3 li {
+  width: 105px;
+  height: 50px;
+ transition: background-position-x 0.6s linear;
+  text-align: center;
+
+
+}
+.menu-3 li a {
+  color: white;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: all 0.45s;
+
+}
+.menu-3 li:hover a {
+  color: #ff6a06;
+}
+.menu-3 li:not(:last-child) {
+  margin-right: 30px;
+ margin-bottom: 30px;
+margin-top:00px;
+}
+
+

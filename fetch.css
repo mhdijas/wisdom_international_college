@@ -1,0 +1,39 @@
+body,
+.fetch{
+  background-color: #696969;
+  font-family: 'Montserrat', sans-serif;
+  color: #fff;
+  font-size: 14px;
+  letter-spacing: 1px;
+
+}
+
+.month {
+  border: none;
+  width: 70%;
+  padding: 10px 20px;
+  display: block;
+  height: 15px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 2px solid rgba(255, 255, 255, 0);
+  overflow: hidden;
+  margin-top: 15px;
+  margin-left: 50px;
+  transition: all 0.5s ease-in-out;
+}
+
+.date1{
+  border: none;
+  width: 70%;
+  padding: 10px 20px;
+  display: block;
+  height: 15px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 2px solid rgba(255, 255, 255, 0);
+  overflow: hidden;
+  margin-top: 15px;
+  margin-left: 50px;
+  transition: all 0.5s ease-in-out;
+}
